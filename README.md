@@ -8,6 +8,7 @@ Buka aplikasi: **https://angsana-x.github.io/sport10/**
 ## Yang baru di v3.2
 
 - **Sistem gugur langsung (knockout)** untuk semua cabang: 2–32 tim, bye otomatis, unggulan opsional, perebutan juara 3, jadwal per babak, bagan bergaris.
+- Jumlah babak per tim per hari bebas (1–6 atau tanpa batas), dan final bisa langsung setelah semifinal — lomba bisa selesai dalam 1 hari.
 - Format grup + gugur kini mendukung kombinasi lain (mis. 2 grup × 4 lolos → perempat final).
 - Petugas masuk dengan **nama akun + PIN**; 5× salah → akun dikunci 10 menit.
 - Hasil babak gugur tidak bisa dihapus/diganti pemenangnya bila laga berikutnya sudah dimainkan.
