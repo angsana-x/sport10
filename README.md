@@ -5,6 +5,13 @@ Jadwal, hasil, klasemen, dan juara pesta olahraga warga: catur, bola voli, tenis
 
 Buka aplikasi: **https://angsana-x.github.io/sport10/**
 
+## Yang baru di v3.2
+
+- **Sistem gugur langsung (knockout)** untuk semua cabang: 2–32 tim, bye otomatis, unggulan opsional, perebutan juara 3, jadwal per babak, bagan bergaris.
+- Format grup + gugur kini mendukung kombinasi lain (mis. 2 grup × 4 lolos → perempat final).
+- Petugas masuk dengan **nama akun + PIN**; 5× salah → akun dikunci 10 menit.
+- Hasil babak gugur tidak bisa dihapus/diganti pemenangnya bila laga berikutnya sudah dimainkan.
+
 ## Cara kerja (kenapa cepat)
 
 | Lapisan | Isi | Waktu tampil |
@@ -31,14 +38,14 @@ Label di kanan atas menunjukkan sumber data:
 
 ## Privasi
 
-`data.json` bersifat publik dan tersimpan di riwayat repo. Isinya hanya nama tim, nama pemain, jadwal, dan hasil.
+`data.json` bersifat publik dan tersimpan di riwayat repo. Isinya hanya nama tim, nama pemain, nomor punggung, jadwal, hasil, dan catatan wasit per pertandingan.
 
 Yang tidak pernah ikut ke `data.json`:
-- nomor HP;
-- nama pendamping;
-- kelas/sekolah anak;
-- akun dan PIN;
-- log aktivitas.
+- nomor HP dan nama pendamping;
+- kelas/sekolah anak dan jenis kelamin pemain (kecuali tenis meja, untuk ganda campuran);
+- catatan tim dan catatan pemain;
+- nama petugas yang mencatat hasil;
+- akun, PIN, dan log aktivitas.
 
 ## Pengaturan di Apps Script (Script Properties)
 
