@@ -1,5 +1,5 @@
 /* SPORT10 service worker — membuat kunjungan ulang langsung terbuka (tanpa menunggu jaringan). */
-var V = 'sport10-3.3.0-cc1a84c108';
+var V = 'sport10-3.3.1-1814465903';
 var SHELL = ['./', 'logo.webp', 'manifest.webmanifest', 'icon-192.png'];
 
 self.addEventListener('install', function (e) {
