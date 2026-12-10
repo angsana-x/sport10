@@ -1,7 +1,7 @@
 {
-  "name": "SPORT10 · RW 10 Bukit Angsana",
+  "name": "SPORT10 · Turnamen Olahraga",
   "short_name": "SPORT10",
-  "description": "One Community, One Sporting Spirit. Jadwal, hasil, klasemen & juara pesta olahraga warga RW 10 Bukit Angsana.",
+  "description": "Jadwal, hasil langsung, klasemen, bagan & juara turnamen olahraga.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",
